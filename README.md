@@ -1,2 +1,3 @@
-# .github
-Senvor organization profile and shared community files
+# senvor-org/.github
+
+The Senvor organization profile (`profile/README.md`) and community files shared by every public Senvor repository.
