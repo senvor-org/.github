@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./logo-dark.svg">
-    <img alt="Senvor" src="./logo-light.svg" width="260">
+    <img alt="senvor" src="./logo-light.svg" width="260">
   </picture>
 </p>
 
@@ -15,7 +15,7 @@
 
 ---
 
-Senvor sends your product's email: login codes, receipts, alerts, newsletters and drip sequences, from one API.
+senvor sends your product's email: login codes, receipts, alerts, newsletters and drip sequences, from one API.
 
 - **Transactional email** over a simple HTTP API or SMTP, with idempotency keys and test-mode keys.
 - **Broadcasts and workflows** with contacts, segments, templates and event-triggered sequences.
@@ -35,7 +35,7 @@ curl https://app.usesenvor.com/api/transactional \
 |---|---|
 | [`cli`](https://github.com/senvor-org/cli) | The `senvor` command line: sign in, send email, call the API and run the MCP bridge for local AI tools |
 
-The Senvor platform itself is closed source.
+The senvor platform itself is closed source.
 
 ## Contact
 
